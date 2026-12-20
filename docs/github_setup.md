@@ -1,0 +1,3 @@
+# GitHub and demonstration
+Create an empty repository named Maintenix. Initialize locally with `git init`, review files, stage with `git add`, commit actual work with descriptive messages, then `git branch -M main`, `git remote add origin YOUR_REPOSITORY_URL`, `git push -u origin main`. Do not invent earlier commits. Clone into a separate directory and run make all, make test, make run and make clean. Update README with your real URL.
+Demonstrate registration, duplicate rejection, measurements, health calculation, fault resolution, service reset, CSV export, restart persistence, tests and commit history. Explain thresholds and limitations. Record actual test results and reflection.

@@ -1,0 +1,4 @@
+build/
+data/records.csv
+data/health_report.csv
+*.tmp
